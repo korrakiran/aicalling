@@ -1,0 +1,44 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: calling
+      POSTGRES_PASSWORD: demo
+    volumes: [calls:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "calling"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+  migrate:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://calling:demo@db/calling
+    command: ["sh", "-ec", "python -m calling.db && python -m calling.seed"]
+    depends_on:
+      db:
+        condition: service_healthy
+  api:
+    build: .
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    environment:
+      DATABASE_URL: postgresql://calling:demo@db/calling
+      MODEL_MODE: local
+      PUBLIC_URL: https://demo.invalid
+      TWILIO_ACCOUNT_SID: AC00000000000000000000000000000000
+      TWILIO_AUTH_TOKEN: demo-token
+      TWILIO_NUMBER: "+12025550101"
+      STAFF_NUMBER: "+12025550102"
+      BUSINESS_INFO: We are open Monday through Friday, nine to five UTC.
+      BUSINESS_TIMEZONE: UTC
+      ENABLE_OUTBOUND: "false"
+    ports: ["127.0.0.1:8011:8011"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8011/ready', timeout=3)"]
+      interval: 3s
+      timeout: 5s
+      retries: 15
+volumes:
+  calls:
