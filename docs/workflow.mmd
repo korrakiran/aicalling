@@ -1,0 +1,39 @@
+flowchart TD
+  inbound["Inbound caller"] --> voice["Twilio Voice · signed POST /voice"]
+  approved["Host approval and consent"] --> reserve["Reserve unique request and approval IDs"]
+  reserve -->|new| calls["Twilio Calls API · one attempt"]
+  reserve -->|duplicate| stop["Return existing CallSid or reconcile"]
+  calls --> voice
+  voice --> xml["FastAPI · register CallSid and return Connect TwiML"]
+  xml --> relay["ConversationRelay · speech recognition and playback"]
+  relay -->|signed WSS setup| socket["Bind call and relay · final prompts only"]
+  socket --> decide["LangGraph · decide<br/>Explicit controls or GPT-5.4 mini intent"]
+  decide --> route{"Requested action?"}
+  route -->|information| speak["Speak approved facts or clarify"]
+  route -->|availability| offer["PostgreSQL · next three free slots"]
+  route -->|option| select["Read selected time back and ask for confirmation"]
+  route -->|explicit yes to pending time| claim["Atomic booking · unique slot and request key"]
+  claim --> outcome{"Commit outcome?"}
+  outcome -->|saved| reference["Speak committed reference"]
+  outcome -->|taken| offer
+  reference --> send["WSS text token"]
+  offer --> send
+  select --> send
+  speak --> send
+  send -->|next turn| relay
+  outcome -->|uncertain| endcall["WSS end · handoff reason"]
+  route -->|staff or goodbye| endcall
+  socket -->|timeout or failure| endcall
+  endcall --> action["Signed POST /action"]
+  action -->|transfer| dial["Dial configured staff number"]
+  action -->|finished| bye["Hang up"]
+  classDef ai fill:#daecff,stroke:#2968af,color:#102c4c
+  classDef db fill:#ede1fc,stroke:#8253bf,color:#302154
+  classDef decision fill:#fff0c1,stroke:#be7c15,color:#433000
+  classDef normal fill:#d5f3e8,stroke:#218162,color:#103e31
+  classDef fallback fill:#ffe2df,stroke:#c04840,color:#532620
+  class decide,relay,voice,calls ai
+  class offer,claim,reserve db
+  class route,outcome decision
+  class inbound,approved,reference,send,bye normal
+  class dial,stop,endcall fallback

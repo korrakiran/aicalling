@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1902.256708333333 1472.38" width="1902.256708333333" height="1472.38" style="--bg:#FFFFFF;--fg:#27272A;background:var(--bg)">
+<style>
+
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="inbound" data-to="voice" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="236.52874999999997,701.4799999999999 236.52874999999997,719.48 331.10420833333353,719.48 331.10420833333353,737.48" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="approved" data-to="reserve" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="554.9349166666666,442.0285 554.9349166666666,491.08000000000004" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="reserve" data-to="calls" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="new" points="507.31174999999996,527.98 507.31174999999996,563.98 430.96674999999993,563.98 430.96674999999993,664.5799999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="reserve" data-to="stop" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="duplicate" points="602.5580833333333,527.98 602.5580833333333,709.78 686.53725,709.78 686.53725,802.0799999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="calls" data-to="voice" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="430.96674999999993,701.4799999999999 430.96674999999993,719.48 331.10420833333353,719.48 331.10420833333353,737.48" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="voice" data-to="xml" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="331.10420833333353,774.38 331.10420833333353,802.0799999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="xml" data-to="relay" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="331.10420833333353,838.9799999999999 331.10420833333353,862.9799999999999 760.0078166666666,862.9799999999999 760.0078166666666,874.9799999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="relay" data-to="socket" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="signed WSS setup" points="820.4749833333333,911.8799999999999 820.4749833333334,1028.1799999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="socket" data-to="decide" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="776.8038166666666,1065.08 776.8038166666666,1077.08 213.20266666666666,1077.08 213.20266666666666,1089.08" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="decide" data-to="route" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="126.60133333333333,1089.08 126.60133333333332,394.18000000000006 1197.0715952380951,394.18000000000006 1197.0715952380951,152.4209285714285" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="route" data-to="speak" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="information" points="1222.0540238095236,177.40335714285703 1222.0540238095236,483.68 871.5769166666665,483.68 871.5769166666665,664.5799999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="route" data-to="offer" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="availability" points="1272.0188809523806,202.385785714286 1272.0188809523806,495.68 1345.2249166666666,495.68 1345.2249166666666,664.5799999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="route" data-to="select" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="option" points="1247.0364523809521,202.38578571428553 1247.0364523809521,495.68 1173.8304166666667,495.68 1173.8304166666667,575.98" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="route" data-to="claim" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="explicit yes to pending time" points="1297.0013095238096,177.40335714285703 1297.0013095238096,238.877 1635.3275833333332,238.877 1635.3275833333332,319.177" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="claim" data-to="outcome" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1635.3275833333332,356.077 1635.3275833333332,405.12850000000026" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="outcome" data-to="reference" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="saved" points="1635.3275833333332,569.6314999999997 1635.3275833333332,664.5799999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="outcome" data-to="offer" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="taken" points="1594.201833333333,528.5057499999996 1594.201833333333,580.58 1426.14525,580.58 1426.14525,664.5799999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="reference" data-to="send" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1635.327583333333,701.4799999999999 1635.327583333333,719.48 1249.9804999999997,719.48 1249.9804999999997,737.48" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="offer" data-to="send" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1385.685083333333,701.4799999999999 1385.685083333333,719.48 1249.9804999999997,719.48 1249.9804999999997,737.48" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="select" data-to="send" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1173.8304166666665,612.88 1173.8304166666665,719.48 1249.9804999999997,719.48 1249.9804999999997,737.48" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="speak" data-to="send" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="871.5769166666666,701.4799999999999 871.5769166666666,719.48 1249.9804999999997,719.48 1249.9804999999997,737.48" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="send" data-to="relay" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="next turn" points="1249.9804999999997,774.38 1249.9804999999997,862.9799999999999 880.94215,862.9799999999999 880.94215,874.9799999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="outcome" data-to="endcall" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="uncertain" points="1676.4533333333334,528.50575 1676.4533333333334,672.88 1745.589583333333,672.88 1745.589583333333,1145.3799999999997 1714.7250833333333,1145.3799999999997 1714.7250833333333,1157.3799999999997" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="route" data-to="endcall" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="staff or goodbye" points="1321.983738095238,152.4209285714285 1321.983738095238,226.877 1802.509708333333,226.877 1802.509708333333,1145.3799999999997 1763.5593333333331,1145.3799999999997 1763.5593333333331,1157.3799999999997" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="socket" data-to="endcall" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="timeout or failure" points="864.14615,1065.08 864.14615,1145.3799999999997 1665.890833333333,1145.3799999999997 1665.890833333333,1157.3799999999997" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="endcall" data-to="action" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1714.7250833333333,1194.2799999999997 1714.7250833333333,1242.2799999999997" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="action" data-to="dial" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="transfer" points="1687.6029166666663,1279.1799999999998 1687.6029166666663,1291.1799999999998 1567.4162499999998,1291.1799999999998 1567.4162499999998,1383.48" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="action" data-to="bye" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="finished" points="1741.8472499999998,1279.1799999999998 1741.8472499999998,1383.48" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="reserve" data-to="calls" data-label="new">
+  <rect x="412.46674999999993" y="570.98" width="36.658" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="430.79574999999994" y="586.13" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">new</text>
+</g>
+<g class="edge-label" data-from="reserve" data-to="stop" data-label="duplicate">
+  <rect x="656.0372499999999" y="716.78" width="60.418000000000006" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="686.2462499999999" y="731.93" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">duplicate</text>
+</g>
+<g class="edge-label" data-from="relay" data-to="socket" data-label="signed WSS setup">
+  <rect x="768.9749833333333" y="954.8799999999999" width="102.59200000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="820.2709833333333" y="970.0299999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">signed WSS setup</text>
+</g>
+<g class="edge-label" data-from="route" data-to="speak" data-label="information">
+  <rect x="837.0769166666665" y="611.58" width="68.73400000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="871.4439166666665" y="626.73" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">information</text>
+</g>
+<g class="edge-label" data-from="route" data-to="offer" data-label="availability">
+  <rect x="1311.2249166666666" y="502.68000000000006" width="67.54600000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1344.9979166666665" y="517.83" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">availability</text>
+</g>
+<g class="edge-label" data-from="route" data-to="select" data-label="option">
+  <rect x="1150.3304166666667" y="502.68000000000006" width="46.162" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1173.4114166666666" y="517.83" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">option</text>
+</g>
+<g class="edge-label" data-from="route" data-to="claim" data-label="explicit yes to pending time">
+  <rect x="1564.8275833333332" y="245.87699999999998" width="140.014" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1634.8345833333333" y="261.027" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">explicit yes to pending time</text>
+</g>
+<g class="edge-label" data-from="outcome" data-to="reference" data-label="saved">
+  <rect x="1611.3275833333332" y="611.58" width="47.35" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1635.0025833333332" y="626.73" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">saved</text>
+</g>
+<g class="edge-label" data-from="outcome" data-to="offer" data-label="taken">
+  <rect x="1404.14525" y="587.58" width="43.786" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1426.03825" y="602.73" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">taken</text>
+</g>
+<g class="edge-label" data-from="send" data-to="relay" data-label="next turn">
+  <rect x="1220.4804999999997" y="825.68" width="58.635999999999996" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1249.7984999999996" y="840.8299999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">next turn</text>
+</g>
+<g class="edge-label" data-from="outcome" data-to="endcall" data-label="uncertain">
+  <rect x="1714.089583333333" y="1084.08" width="62.794000000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1745.4865833333329" y="1099.23" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">uncertain</text>
+</g>
+<g class="edge-label" data-from="route" data-to="endcall" data-label="staff or goodbye">
+  <rect x="1756.009708333333" y="1051.7799999999997" width="92.49400000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1802.256708333333" y="1066.9299999999998" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">staff or goodbye</text>
+</g>
+<g class="edge-label" data-from="socket" data-to="endcall" data-label="timeout or failure">
+  <rect x="817.14615" y="1108.08" width="93.68200000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="863.98715" y="1123.23" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">timeout or failure</text>
+</g>
+<g class="edge-label" data-from="action" data-to="dial" data-label="transfer">
+  <rect x="1539.4162499999998" y="1298.1799999999998" width="55.666000000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1567.2492499999998" y="1313.33" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">transfer</text>
+</g>
+<g class="edge-label" data-from="action" data-to="bye" data-label="finished">
+  <rect x="1714.3472499999998" y="1322.1799999999998" width="54.478" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1741.5862499999998" y="1337.33" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">finished</text>
+</g>
+<g class="node" data-id="inbound" data-label="Inbound caller" data-shape="rectangle">
+  <rect x="173.68724999999998" y="664.5799999999999" width="125.68299999999999" height="36.900000000000006" rx="0" ry="0" fill="#d5f3e8" stroke="#218162" stroke-width="0.75" />
+  <text x="236.52874999999997" y="683.03" text-anchor="middle" font-size="13" font-weight="500" fill="#103e31" dy="4.55">Inbound caller</text>
+</g>
+<g class="node" data-id="voice" data-label="Twilio Voice · signed POST /voice" data-shape="rectangle">
+  <rect x="210.83520833333353" y="737.48" width="240.53799999999995" height="36.900000000000006" rx="0" ry="0" fill="#daecff" stroke="#2968af" stroke-width="0.75" />
+  <text x="331.10420833333353" y="755.9300000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#102c4c" dy="4.55">Twilio Voice · signed POST /voice</text>
+</g>
+<g class="node" data-id="approved" data-label="Host approval and consent" data-shape="rectangle">
+  <rect x="455.78441666666663" y="405.12850000000003" width="198.301" height="36.900000000000006" rx="0" ry="0" fill="#d5f3e8" stroke="#218162" stroke-width="0.75" />
+  <text x="554.9349166666666" y="423.5785" text-anchor="middle" font-size="13" font-weight="500" fill="#103e31" dy="4.55">Host approval and consent</text>
+</g>
+<g class="node" data-id="reserve" data-label="Reserve unique request and approval IDs" data-shape="rectangle">
+  <rect x="412.06541666666664" y="491.08000000000004" width="285.73900000000003" height="36.900000000000006" rx="0" ry="0" fill="#ede1fc" stroke="#8253bf" stroke-width="0.75" />
+  <text x="554.9349166666666" y="509.53000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#302154" dy="4.55">Reserve unique request and approval IDs</text>
+</g>
+<g class="node" data-id="calls" data-label="Twilio Calls API · one attempt" data-shape="rectangle">
+  <rect x="327.37024999999994" y="664.5799999999999" width="207.19299999999996" height="36.900000000000006" rx="0" ry="0" fill="#daecff" stroke="#2968af" stroke-width="0.75" />
+  <text x="430.96674999999993" y="683.03" text-anchor="middle" font-size="13" font-weight="500" fill="#102c4c" dy="4.55">Twilio Calls API · one attempt</text>
+</g>
+<g class="node" data-id="stop" data-label="Return existing CallSid or reconcile" data-shape="rectangle">
+  <rect x="562.5632499999999" y="802.0799999999999" width="247.94799999999998" height="36.900000000000006" rx="0" ry="0" fill="#ffe2df" stroke="#c04840" stroke-width="0.75" />
+  <text x="686.5372499999999" y="820.53" text-anchor="middle" font-size="13" font-weight="500" fill="#532620" dy="4.55">Return existing CallSid or reconcile</text>
+</g>
+<g class="node" data-id="xml" data-label="FastAPI · register CallSid and return Connect TwiML" data-shape="rectangle">
+  <rect x="156.00120833333352" y="802.0799999999999" width="350.206" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="331.10420833333353" y="820.53" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">FastAPI · register CallSid and return Connect TwiML</text>
+</g>
+<g class="node" data-id="relay" data-label="ConversationRelay · speech recognition and playback" data-shape="rectangle">
+  <rect x="639.0734833333333" y="874.9799999999999" width="362.8029999999999" height="36.900000000000006" rx="0" ry="0" fill="#daecff" stroke="#2968af" stroke-width="0.75" />
+  <text x="820.4749833333333" y="893.43" text-anchor="middle" font-size="13" font-weight="500" fill="#102c4c" dy="4.55">ConversationRelay · speech recognition and playback</text>
+</g>
+<g class="node" data-id="socket" data-label="Bind call and relay · final prompts only" data-shape="rectangle">
+  <rect x="689.4614833333334" y="1028.1799999999998" width="262.02699999999993" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="820.4749833333333" y="1046.6299999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Bind call and relay · final prompts only</text>
+</g>
+<g class="node" data-id="decide" data-label="LangGraph · decide
+Explicit controls or GPT-5.4 mini intent" data-shape="rectangle">
+  <rect x="40" y="1089.08" width="259.804" height="53.800000000000004" rx="0" ry="0" fill="#daecff" stroke="#2968af" stroke-width="0.75" />
+  <text x="169.902" y="1115.98" text-anchor="middle" font-size="13" font-weight="500" fill="#102c4c"><tspan x="169.902" dy="-3.9000000000000012">LangGraph · decide</tspan><tspan x="169.902" dy="16.900000000000002">Explicit controls or GPT-5.4 mini intent</tspan></text>
+</g>
+<g class="node" data-id="route" data-label="Requested action?" data-shape="diamond">
+  <polygon points="1259.5276666666666,40 1346.9661666666666,127.4385 1259.5276666666666,214.877 1172.0891666666666,127.4385" fill="#fff0c1" stroke="#be7c15" stroke-width="0.75" />
+  <text x="1259.5276666666666" y="127.4385" text-anchor="middle" font-size="13" font-weight="500" fill="#433000" dy="4.55">Requested action?</text>
+</g>
+<g class="node" data-id="speak" data-label="Speak approved facts or clarify" data-shape="rectangle">
+  <rect x="758.7179166666666" y="664.5799999999999" width="225.71799999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="871.5769166666666" y="683.03" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Speak approved facts or clarify</text>
+</g>
+<g class="node" data-id="offer" data-label="PostgreSQL · next three free slots" data-shape="rectangle">
+  <rect x="1264.304583333333" y="664.5799999999999" width="242.76099999999997" height="36.900000000000006" rx="0" ry="0" fill="#ede1fc" stroke="#8253bf" stroke-width="0.75" />
+  <text x="1385.685083333333" y="683.03" text-anchor="middle" font-size="13" font-weight="500" fill="#302154" dy="4.55">PostgreSQL · next three free slots</text>
+</g>
+<g class="node" data-id="select" data-label="Read selected time back and ask for confirmation" data-shape="rectangle">
+  <rect x="1012.4359166666666" y="575.98" width="322.78899999999993" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1173.8304166666665" y="594.4300000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Read selected time back and ask for confirmation</text>
+</g>
+<g class="node" data-id="claim" data-label="Atomic booking · unique slot and request key" data-shape="rectangle">
+  <rect x="1484.3070833333331" y="319.177" width="302.041" height="36.900000000000006" rx="0" ry="0" fill="#ede1fc" stroke="#8253bf" stroke-width="0.75" />
+  <text x="1635.3275833333332" y="337.627" text-anchor="middle" font-size="13" font-weight="500" fill="#302154" dy="4.55">Atomic booking · unique slot and request key</text>
+</g>
+<g class="node" data-id="outcome" data-label="Commit outcome?" data-shape="diamond">
+  <polygon points="1635.3275833333335,405.12850000000003 1717.5790833333335,487.38 1635.3275833333335,569.6315 1553.0760833333334,487.38" fill="#fff0c1" stroke="#be7c15" stroke-width="0.75" />
+  <text x="1635.3275833333335" y="487.38" text-anchor="middle" font-size="13" font-weight="500" fill="#433000" dy="4.55">Commit outcome?</text>
+</g>
+<g class="node" data-id="reference" data-label="Speak committed reference" data-shape="rectangle">
+  <rect x="1535.065583333333" y="664.5799999999999" width="200.524" height="36.900000000000006" rx="0" ry="0" fill="#d5f3e8" stroke="#218162" stroke-width="0.75" />
+  <text x="1635.327583333333" y="683.03" text-anchor="middle" font-size="13" font-weight="500" fill="#103e31" dy="4.55">Speak committed reference</text>
+</g>
+<g class="node" data-id="send" data-label="WSS text token" data-shape="rectangle">
+  <rect x="1185.6569999999997" y="737.48" width="128.647" height="36.900000000000006" rx="0" ry="0" fill="#d5f3e8" stroke="#218162" stroke-width="0.75" />
+  <text x="1249.9804999999997" y="755.9300000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#103e31" dy="4.55">WSS text token</text>
+</g>
+<g class="node" data-id="endcall" data-label="WSS end · handoff reason" data-shape="rectangle">
+  <rect x="1617.056583333333" y="1157.3799999999997" width="195.337" height="36.900000000000006" rx="0" ry="0" fill="#ffe2df" stroke="#c04840" stroke-width="0.75" />
+  <text x="1714.725083333333" y="1175.8299999999997" text-anchor="middle" font-size="13" font-weight="500" fill="#532620" dy="4.55">WSS end · handoff reason</text>
+</g>
+<g class="node" data-id="action" data-label="Signed POST /action" data-shape="rectangle">
+  <rect x="1633.3585833333332" y="1242.2799999999997" width="162.73299999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1714.7250833333333" y="1260.7299999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Signed POST /action</text>
+</g>
+<g class="node" data-id="dial" data-label="Dial configured staff number" data-shape="rectangle">
+  <rect x="1466.0427499999996" y="1383.48" width="202.74699999999999" height="36.900000000000006" rx="0" ry="0" fill="#ffe2df" stroke="#c04840" stroke-width="0.75" />
+  <text x="1567.4162499999995" y="1401.93" text-anchor="middle" font-size="13" font-weight="500" fill="#532620" dy="4.55">Dial configured staff number</text>
+</g>
+<g class="node" data-id="bye" data-label="Hang up" data-shape="rectangle">
+  <rect x="1696.78975" y="1383.48" width="90.11500000000001" height="36.900000000000006" rx="0" ry="0" fill="#d5f3e8" stroke="#218162" stroke-width="0.75" />
+  <text x="1741.8472499999998" y="1401.93" text-anchor="middle" font-size="13" font-weight="500" fill="#103e31" dy="4.55">Hang up</text>
+</g>
+</svg>
